@@ -5,3 +5,6 @@ Either way the Relative or ScatterLayout will only be used for the design screen
 Then we will create 3 seperate layouts for mobile, tablet and desktop (first desktop, then mobile, and lastly tablet) and use ResponsiveLayout to choose which is appropriate. 
 
 On screens where we will be scrolling through lots of widgets, like a database view, we will use some kind of RecycleView layout or RefreshLayout. 
+
+
+***That being said, if RelativeLayout is used, we'll have to figure out how to manage the window resizing issue with the trees moving independently.
